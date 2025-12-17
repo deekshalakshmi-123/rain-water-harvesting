@@ -1,0 +1,31 @@
+body{
+   background-color: bisque;
+
+}
+.container {
+    margin: auto;
+    padding: 30px;
+    border: 0 solid blue;
+    border-width: 2px;
+    gap:30px;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    display: flex;
+    flex-direction: row;
+    width: 100x;
+    height: 100px;
+    padding: 10px;
+    margin: auto;
+    gap:30px;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    background-color: blueviolet;
+}
+button:hover{
+    cursor: pointer;
+    background-color: bisque;
+}
